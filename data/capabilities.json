@@ -1,0 +1,45 @@
+{
+  "credit_card": {
+    "label": "Credit / Debit Card",
+    "supportedRefundTypes": [
+      "instant"
+    ],
+    "successRate": 0.95,
+    "estimatedMinutes": 120,
+    "description": "Cards support instant refunds. Funds are returned to the card within minutes to a few hours."
+  },
+  "mobile_wallet": {
+    "label": "Mobile Wallet",
+    "supportedRefundTypes": [
+      "instant"
+    ],
+    "successRate": 0.98,
+    "estimatedMinutes": 15,
+    "description": "Mobile wallets (M-Pesa, mobile money) support fast, highly reliable instant refunds to the wallet."
+  },
+  "bank_transfer": {
+    "label": "Bank Transfer / EFT",
+    "supportedRefundTypes": [
+      "delayed"
+    ],
+    "successRate": 0.85,
+    "estimatedMinutes": 7200,
+    "description": "Bank transfers only support delayed refunds. Funds take 3-7 business days due to bank processing windows."
+  },
+  "bnpl": {
+    "label": "Buy Now, Pay Later",
+    "supportedRefundTypes": [
+      "delayed"
+    ],
+    "successRate": 0.8,
+    "estimatedMinutes": 10080,
+    "description": "BNPL refunds are delayed — they must wait for settlement before the refund can be issued."
+  },
+  "cash": {
+    "label": "Cash / Pay-on-Delivery",
+    "supportedRefundTypes": [],
+    "successRate": 0,
+    "estimatedMinutes": null,
+    "description": "Cash and pay-on-delivery payments cannot be refunded automatically. A manual bank transfer must be arranged by the finance team."
+  }
+}

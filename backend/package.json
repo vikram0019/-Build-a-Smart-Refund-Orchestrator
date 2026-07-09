@@ -1,0 +1,17 @@
+{
+  "name": "afripay-refund-orchestrator-backend",
+  "version": "1.0.0",
+  "description": "Node.js + Express backend for the Afripay Smart Refund Orchestrator.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "export-data": "node scripts/exportTestData.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  },
+  "license": "MIT"
+}
